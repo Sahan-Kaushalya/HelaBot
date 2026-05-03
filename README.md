@@ -2,6 +2,10 @@
 
 HelaBot is a responsive React + Vite chatbot workspace built with OpenRouter. It supports markdown-rich answers, conversation history, image attachments, multiple assistant modes, and a polished dark/light interface.
 
+![HelaBot Preview](UI/screenshots/helabot.jpeg)
+
+![Design Showcase](UI/screenshots/_Design_an_Eye-Catching_Professional_Showcase__202605032352.jpeg)
+
 ## What It Does
 
 HelaBot gives users a compact chat experience with:
@@ -54,8 +58,6 @@ VITE_OPENROUTER_BASE_URL=https://openrouter.ai/api/v1/chat/completions
 
 ![Chat Preview](UI/screenshots/chat.png)
 
-![HelaBot Preview](UI/screenshots/helabot.jpeg)
-
 ![Technical Support Avatar](UI/screenshots/technical-support.png)
 
 ![Multiple Models](UI/screenshots/multiple%20models%20.png)
@@ -63,8 +65,6 @@ VITE_OPENROUTER_BASE_URL=https://openrouter.ai/api/v1/chat/completions
 ![AI Chatbot Development Showcase 1](UI/screenshots/AI_Chatbot_Development_Showcase_202605032353%20(1).jpeg)
 
 ![AI Chatbot Development Showcase](UI/screenshots/AI_Chatbot_Development_Showcase_202605032353.jpeg)
-
-![Design Showcase](UI/screenshots/_Design_an_Eye-Catching_Professional_Showcase__202605032352.jpeg)
 
 ![Screenshot 2026-05-03 234919](UI/screenshots/Screenshot%202026-05-03%20234919.png)
 
