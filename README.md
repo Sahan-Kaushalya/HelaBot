@@ -45,11 +45,6 @@ VITE_OPENROUTER_API_KEY=your_openrouter_key_here
 VITE_OPENROUTER_BASE_URL=https://openrouter.ai/api/v1/chat/completions
 ```
 
-## UI Preview
-
-- UI documentation: [UI/README.md](UI/README.md)
-- Current preview screenshot: [UI/screenshots/UI-light-mode.png](UI/screenshots/UI-light-mode.png)
-
 ## Screenshot Gallery
 
 ![UI Light Mode](UI/screenshots/UI-light-mode.png)
